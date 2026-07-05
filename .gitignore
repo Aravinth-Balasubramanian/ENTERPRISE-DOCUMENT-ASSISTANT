@@ -1,0 +1,73 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Python Build Files
+build/
+dist/
+*.egg-info/
+
+# ===========================
+# Database
+# ===========================
+*.db
+*.sqlite3
+
+# ===========================
+# Vector Database
+# ===========================
+vector_db/
+chroma_db/
+chroma/
+
+# ===========================
+# Uploaded Files
+# ===========================
+uploads/
+
+# ===========================
+# Model Files
+# ===========================
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# ===========================
+# Temporary Files
+# ===========================
+temp/
+tmp/
+.cache/
+
+# ===========================
+# Streamlit
+# ===========================
+.streamlit/secrets.toml
